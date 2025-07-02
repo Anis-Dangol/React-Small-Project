@@ -4,8 +4,9 @@
 // import Calculator from "./components/Calculator/Calculator";
 // import ToggleBackgroundColor from "./components/ToggleBackgroundColor/ToggleBackgroundColor";
 // import HiddenSearchBar from "./components/HiddenSearchBar/HiddenSearchBar";
-
-import Testimonials from "./components/Testimonials/Testimonials";
+// import Testimonials from "./components/Testimonials/Testimonials";
+import accordionData from "./components/Accordion/utils/content";
+import Accordion from "./components/Accordion/Accordion";
 
 
 
@@ -18,7 +19,12 @@ const App = () => {
       {/* <Calculator /> */}
       {/* <ToggleBackgroundColor /> */}
       {/* <HiddenSearchBar /> */}
-      <Testimonials />
+      {/* <Testimonials /> */}
+      <div className="accordion">
+        {accordionData.map(({ title, content }) => (
+      <Accordion title={title} content={content} />
+        ))}
+      </div>
     </div>
   );
 };
