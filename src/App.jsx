@@ -3,7 +3,9 @@
 // import Todo from "./components/Todo/Todo";
 // import Calculator from "./components/Calculator/Calculator";
 // import ToggleBackgroundColor from "./components/ToggleBackgroundColor/ToggleBackgroundColor";
-import HiddenSearchBar from "./components/HiddenSearchBar/HiddenSearchBar";
+// import HiddenSearchBar from "./components/HiddenSearchBar/HiddenSearchBar";
+
+import Testimonials from "./components/Testimonials/Testimonials";
 
 
 
@@ -15,7 +17,8 @@ const App = () => {
       {/* <Meals /> */}
       {/* <Calculator /> */}
       {/* <ToggleBackgroundColor /> */}
-      <HiddenSearchBar />
+      {/* <HiddenSearchBar /> */}
+      <Testimonials />
     </div>
   );
 };
