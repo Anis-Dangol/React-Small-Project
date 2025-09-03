@@ -7,29 +7,33 @@
 // import Testimonials from "./components/Testimonials/Testimonials";
 // import accordionData from "./components/Accordion/utils/content";
 // import Accordion from "./components/Accordion/Accordion";
+// import Form from "./components/Form/Form";
 
-import Form from "./components/Form/Form";
-
-
+// const App = () => {
+//   return (
+//     <div>
+//       <Counter />
+//       < Todo />
+//       <Meals />
+//       <Calculator />
+//       <ToggleBackgroundColor />
+//       <HiddenSearchBar />
+//       <Testimonials />
+//       <div className="accordion">
+//         {accordionData.map(({ title, content }) => (
+//       <Accordion title={title} content={content} />
+//         ))}
+//       </div>
+//       <Form />
+//     </div>
+//   );
+// };
+// export default App;
 
 const App = () => {
   return (
-    <div>
-      {/* <Counter /> */}
-      {/* < Todo /> */}
-      {/* <Meals /> */}
-      {/* <Calculator /> */}
-      {/* <ToggleBackgroundColor /> */}
-      {/* <HiddenSearchBar /> */}
-      {/* <Testimonials /> */}
-      {/* <div className="accordion">
-        {accordionData.map(({ title, content }) => (
-      <Accordion title={title} content={content} />
-        ))}
-      </div> */}
-      <Form />
-    </div>
-  );
-};
+    <div></div>
+  )
+}
 
 export default App;
