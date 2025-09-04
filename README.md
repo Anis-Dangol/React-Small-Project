@@ -1,12 +1,45 @@
-# React + Vite
+# React.JS Monster Project Demos
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This repository contains a collection of demo projects built with React.js. The demos are designed to help you learn and practice core React concepts, including components, state management, props, hooks, and more.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Multiple mini-projects and demos
+- Clean, well-commented code
+- Examples of modern React patterns
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/your-username/project-demos.git
+   ```
+2. **Navigate to the project folder:**
+   ```bash
+   cd project-demos
+   ```
+3. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+4. **Start the development server:**
+   ```bash
+   npm start
+   ```
+
+## Folder Structure
+
+- `/src` - Source code for all demos
+
+## Requirements
+
+- Node.js (v14 or higher)
+- npm
+
+## License
+
+This project is licensed under the MIT License.
+
+---
+
+Feel free to explore, modify, and contribute!
